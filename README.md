@@ -93,8 +93,30 @@ Frontend dev server: **http://localhost:5173**
 
 Frontend: **http://localhost:5173**  
 Admin Panel: **http://localhost:5173/admin** (Add & manage recipes)
+##  Display
 
-## 📄 License
+
+<img width="1868" height="840" alt="Screenshot 2025-08-14 144922" src="https://github.com/user-attachments/assets/6ba6dd43-8cab-4ba8-a216-fb5b11d382e8" />
+
+
+
+
+
+
+
+
+<img width="1868" height="837" alt="Screenshot 2025-08-14 144946" src="https://github.com/user-attachments/assets/208fdc23-fdea-4cdf-b6c4-5dc7e652e47d" />
+
+<img width="1886" height="824" alt="Screenshot 2025-08-14 145028" src="https://github.com/user-attachments/assets/99cf2f56-999a-4966-a44d-57cf250ea157" />
+
+
+
+
+<img width="1893" height="852" alt="Screenshot 2025-08-14 145104" src="https://github.com/user-attachments/assets/46ab2b57-5f3f-4861-8890-567bc6d8ae74" />
+
+
+
+##  License
 
 This project is open source under the **MIT License**.  
 You are free to use, modify, and distribute this software with attribution.  
