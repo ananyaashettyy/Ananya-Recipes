@@ -14,7 +14,7 @@ A simple, full-stack recipe manager with searchable categories, visual veg/non-v
 -  **Detailed recipe pages** (ingredients, steps, serving tips)
 -  **Search & filter** by category
 -  **Admin Panel** for adding & managing recipes
--  > (Planned)* Admin authentication (email, username, password)
+  > (Planned)* Admin authentication (email, username, password)
 
 ---
 
@@ -23,9 +23,9 @@ A simple, full-stack recipe manager with searchable categories, visual veg/non-v
 - **Frontend:** Vite + React (TypeScript/JavaScript)
 - **Backend:** Node.js, Express
 - **Uploads:** Multer (local disk; cloud planned)
-- **Styling:** CSS / SCSS / Tailwind
+- **Styling:** CSS 
 
-> Replace any placeholders below with your actual configuration.
+
 
 ---
 
